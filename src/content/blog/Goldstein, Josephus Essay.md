@@ -3,7 +3,7 @@ title: 'Josephus Flavius, or Joseph ben Matthias: Traitor to His People or Hero 
 description: 'article'
 author: 'Matan Goldstein'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/goldstein_issue_iii_pic.jpeg'
 ---
 
 A Jewish nobleman, commander of the Galilean forces, and later a companion and advisor of the future emperor Titus during the siege of Jerusalem: such a life might seem the stuff of fiction. Yet this was the extraordinary trajectory of Flavius Josephus.

@@ -3,7 +3,7 @@ title: 'The Keepers of Men'
 description: 'article'
 author: 'Gianna DeBono'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/debono_issue_iii_pic.png'
 ---
 
 **I**

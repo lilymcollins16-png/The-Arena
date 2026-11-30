@@ -3,7 +3,7 @@ title: 'Defective Love'
 description: 'article'
 author: 'Bridget Noonan'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/noonan_issue_iii_pic.jpeg'
 ---
 
 “The road to hell is paved with good intentions”; why, if people start from a place of love, are they able to fall into evil? The Pharisees loved God, Confederate soldiers loved their families, and Hitler loved his country. All of these groups are villains of history because they committed great evil despite their evils stemming from what appeared to be love. Christians know they are called to love, but they often fall astray from morality even while championing love as their motivation. So where does love go wrong? In this essay, I explore two questions: what is love? How is it corrupted?

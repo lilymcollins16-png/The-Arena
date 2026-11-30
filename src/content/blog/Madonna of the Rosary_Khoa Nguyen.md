@@ -3,7 +3,7 @@ title: 'Madonna of the Rosary'
 description: 'article'
 author: 'Khoa Nguyen'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/nguyen_issue_iii_pic.jpeg'
 ---
 
 for *St. Pier Giorgio Frassati*

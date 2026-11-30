@@ -3,7 +3,7 @@ title: 'Vesicar: A Dialogue Concerning the Nature of the Universe'
 description: 'article'
 author: 'Josh Slagle'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/slagle_issue_iii_pic.jpeg'
 ---
 
 *Licros:* Vesicar, Vesicar! Tell me, what were your opinions of what Sceptor discussed?

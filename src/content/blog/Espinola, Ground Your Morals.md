@@ -3,7 +3,7 @@ title: 'Ground Your Morals'
 description: 'article'
 author: 'Josh Espinola'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/espinola_issue_iii_pic.jpeg'
 ---
 
 **Introduction**

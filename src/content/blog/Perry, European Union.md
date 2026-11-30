@@ -3,7 +3,7 @@ title: 'Is the European Union Heading Toward Dissolution? A Critical Analysis of
 description: 'article'
 author: 'Jack Perry'
 pubDate: 'Nov 30, 2026'
-heroImage: '../../assets/Issue III Cover.png'
+heroImage: '../../assets/perry_issue_iii_pic.jpeg'
 ---
 
 The European Union is an impressive milestone in European politics for many reasons, but perhaps the most notable one is that it marks an era of cooperation for the first time in history between its members on the continent. The EU is an economic and political alliance where member states participate in a parliamentary system and a single currency, as well as other treaties meant to grow trade. However, today the European Union (EU) faces novel challenges that threaten its economic structure and its culture of cooperation between member states. The rest of this decade will prove critical for the EU as it faces ongoing systemic issues with no clear path forward, such as unchecked mass migration from the Middle East and Africa and an inability to regulate economic policy among its member states. Analysis of current EU policies, political trends in EU member nations, and international economic trends suggests the most logical forecast is that the EU will dissolve within the next ten years unless it drastically changes course in the near future.
