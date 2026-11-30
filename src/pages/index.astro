@@ -3,7 +3,7 @@ import BaseHead from "../components/BaseHead.astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import AboutHeroImage from "../assets/issue1.jpg";
-import AM250Image from "../assets/AM250.jpg";
+import Issue3Image from "../assets/Issue III Cover.png";
 import Issue2Image from "../assets/Issue II.png";
 import Arena_Photo from "../assets/colosseum.jpeg";
 import Logo from "../assets/logo.png";
@@ -112,43 +112,42 @@ const reviews = posts.filter((post) => post.data.category === "reviews");
 				<div class="issues">
 					<a
 						class="issue"
-						href="/pdfs/Issue_2.pdf"
+						href="/pdfs/IssueIIIWebsite.pdf"
 						target="_blank"
 					>
 						<span class="issue__label">Current Issue</span>
 						<div class="issue__cover">
 							<img
-								src={Issue2Image.src}
-								alt="Cover of the The Arena Journal Issue No. 2"
+								src={Issue3Image.src}
+								alt="Cover of the The Arena Journal Issue No. III"
 								width="500"
 								height="750"
 							/>
 						</div>
-						<h3 class="issue__title">The Arena Issue No. 2: Reclaiming Film</h3>
+						<h3 class="issue__title">The Arena Issue No. III</h3>
+						<p class="issue__dek">
+							Exploring areas of enthusiasm
+							across intellectal disciplines
+						</p>
+						<span class="issue__cta">Read the current issue</span>
+					</a>
+					<a class="issue" href="/pdfs/Issue_2.pdf" target="_blank">
+						<span class="issue__label">From the Archive</span>
+						<div class="issue__cover">
+							<img
+								src={Issue2Image.src}
+								alt="Cover of The Arena Issue II: Reclaiming Film"
+								width="500"
+								height="750"
+							/>
+						</div>
+						<h3 class="issue__title">The Arena Issue No. II: Reclaiming Film</h3>
 						<p class="issue__dek">
 							Reclaiming Film: 
 							explore cinematic themes from 
 							both the modern age and times of old
 						</p>
-						<span class="issue__cta">Read the current issue</span>
-					</a>
-					<a class="issue" href="/pdfs/ArenaAM250.pdf" target="_blank">
-						<span class="issue__label">From the Archive</span>
-						<div class="issue__cover">
-							<img
-								src={AM250Image.src}
-								alt="Cover of The Arena Special Issue: America 250"
-								width="500"
-								height="750"
-							/>
-						</div>
-						<h3 class="issue__title">The Arena Special Issue: America 250</h3>
-						<p class="issue__dek">
-							Essays on the American founding, its inheritances,
-							and what is owed to a republic turning two hundred
-							fifty.
-						</p>
-						<span class="issue__cta">Read Special Issue: America 250</span>
+						<span class="issue__cta">Read Issue II</span>
 					</a>
 				</div>
 			</section>
