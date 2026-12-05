@@ -172,6 +172,52 @@
 }
 
 /* --------------------------------------------------------------------
+   Issue III purchase callout
+   -------------------------------------------------------------------- */
+
+.issue-promo {
+  max-width: 46rem;
+  margin: 2.5rem auto 0;
+  padding: 1.75rem 1.5rem;
+  border-top: var(--rule);
+  border-bottom: var(--rule);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  text-align: center;
+}
+
+.issue-promo__text {
+  margin: 0;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.issue-promo__button {
+  display: inline-block;
+  border: 1px solid var(--color-oxblood);
+  background: transparent;
+  color: var(--color-oxblood);
+  padding: 0.85rem 2.25rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.issue-promo__button:hover {
+  background: var(--color-oxblood);
+  color: var(--color-paper);
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------
    Featured essay
    -------------------------------------------------------------------- */
 
@@ -430,6 +476,12 @@
 @media (max-width: 760px) {
   .masthead {
     padding: 2.75rem 1.25rem 2.25rem;
+  }
+
+  .issue-promo {
+    margin: 2rem 1.25rem 0;
+    flex-direction: column;
+    text-align: center;
   }
 
   .hero-photo {
